@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohamed Tanash 👋
 
-**Senior Full Stack Developer · 4+ years · Cairo, Egypt 🇪🇬 · Open to remote & relocation**
+**Senior Full Stack Developer · 4+ years · Cairo, Egypt 🇪🇬 · Open to full-time, part-time & freelance work · remote or relocation**
 
 I build production web and mobile apps end to end with TypeScript, Node.js, NestJS, React and React Native:
 from backend architecture and databases to the UI, the infrastructure and the deploy.
@@ -19,6 +19,7 @@ from backend architecture and databases to the UI, the infrastructure and the de
 - I ship my own products too: a **POS & van-sales suite**, a **workshop management system** and **an Android game with ~1,600 daily players**
 - I like the hard parts: slow queries, legacy migrations, event-driven systems and infrastructure cost
 - Production **AI / LLM work**: MCP servers, tool calling, streaming and validated structured output
+- I build **2D games with Godot**, from gameplay to the backend, live updates and crash tracking
 - Arabic (native) · English (fluent)
 
 ## Tech stack
@@ -96,5 +97,6 @@ Management system for aluminum and UPVC workshops: calculates sizes and material
 
 ## Let's talk
 
-Open to **senior full stack roles**, remote or with relocation.
+Open to **full-time senior full stack roles** (remote or with relocation), **part-time work** and **freelance projects**: AI features, backend and APIs, performance, full stack products and 2D games.
+See [how I can help](https://mohamed-tanash.vercel.app/hire/).
 Email me at **[mohamedtanash104@gmail.com](mailto:mohamedtanash104@gmail.com)**, or find me on [LinkedIn](https://www.linkedin.com/in/mohamed-tanash).
