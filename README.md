@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohamed Tanash 👋
 
-**Full Stack Developer · 4+ years · Cairo, Egypt 🇪🇬 · Open to remote & relocation**
+**Senior Full Stack Developer · 4+ years · Cairo, Egypt 🇪🇬 · Open to remote & relocation**
 
 I build production web and mobile apps end to end with TypeScript, Node.js, NestJS, React and React Native:
 from backend architecture and databases to the UI, the infrastructure and the deploy.
@@ -80,10 +80,10 @@ Scavenge, craft and travel a real map of Egypt to find your family. **~1,600 dai
 
 ### 🧾 Orino POS & Vansales
 
-Business software for retail and field sales, built for [Orino Apps](https://www.orinoapps.com/).
+Business software for retail and field sales, built for Orino Apps.
 
-- **Orino POS**: billing, inventory, staff performance and real-time reports. [App](https://pos.orinoapps.com/) · [Website](https://www.orinoapps.com/)
-- **Orino Vansales**: field sales and deliveries that work offline and sync with the warehouse. [App](https://vansale.orinoapps.com/login) · [Product page](https://www.orinoapps.com/vansales)
+- **Orino POS**: billing, inventory, staff performance and real-time reports. [App](https://pos.orinoapps.com/)
+- **Orino Vansales**: field sales and deliveries that work offline and sync with the warehouse. [App](https://vansale.orinoapps.com/login)
 - One admin dashboard for both. [Dashboard](https://admin.orinoapps.com/login)
 
 ### 🔨 [Warshaty (ورشتي)](https://warshaty.net)
@@ -96,5 +96,5 @@ Management system for aluminum and UPVC workshops: calculates sizes and material
 
 ## Let's talk
 
-Open to **full stack roles**, remote or with relocation.
+Open to **senior full stack roles**, remote or with relocation.
 Email me at **[mohamedtanash104@gmail.com](mailto:mohamedtanash104@gmail.com)**, or find me on [LinkedIn](https://www.linkedin.com/in/mohamed-tanash).
