@@ -2,113 +2,99 @@
 
 # Hi, I'm Mohamed Tanash 👋
 
-**Senior Backend / Fullstack Engineer · 4+ years of experience · Cairo, Egypt 🇪🇬 · Open to relocation ✈️**
+**Full Stack Developer · 4+ years · Cairo, Egypt 🇪🇬 · Open to remote & relocation**
 
-I build and scale production web and mobile applications with TypeScript, Node.js, NestJS, React and AWS.
+I build production web and mobile apps end to end with TypeScript, Node.js, NestJS, React and React Native:
+from backend architecture and databases to the UI, the infrastructure and the deploy.
 
+[![Email](https://img.shields.io/badge/Email-mohamedtanash104%40gmail.com-05122A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedtanash104@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mohamed--tanash.vercel.app-05122A?style=for-the-badge&logo=vercel&logoColor=white)](https://mohamed-tanash.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamed--tanash-05122A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-tanash)
-[![GitHub followers](https://img.shields.io/github/followers/Mtanash?label=Follow&style=for-the-badge&logo=github&color=05122A)](https://github.com/Mtanash)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamed--tanash-05122A?style=for-the-badge)](https://www.linkedin.com/in/mohamed-tanash)
 
 </div>
 
----
+## About me
 
-## 👨‍💻 About me
+- Full Stack Developer at **Fitlog**, a coaching platform for trainers and their clients, where I work across **18 NestJS services**, the React web app and the React Native app
+- I ship my own products too: a **POS & van-sales suite**, a **workshop management system** and **an Android game with ~1,600 daily players**
+- I like the hard parts: slow queries, legacy migrations, event-driven systems and infrastructure cost
+- Production **AI / LLM work**: MCP servers, tool calling, streaming and validated structured output
+- Arabic (native) · English (fluent)
 
-- 🏢 Currently a **Fullstack Developer at Fitlog** (remote)
-- 🧾 Built **Orino POS** and **Orino Vansales**, plus **Warshaty**, a management system for aluminum & UPVC workshops
-- 🏗 Microservices, event-driven systems, asynchronous processing and legacy modernization
-- 🤖 Production **AI / LLM integrations**: streaming responses, tool calling and validated structured output
-- ☁️ End-to-end ownership: backend architecture, web and mobile, databases, AWS and CI/CD
-- 🌍 Arabic (native) · English (fluent)
-
----
-
-## 🛠 Tech Stack
+## Tech stack
 
 <div align="center">
 
-**Backend & Architecture**
-
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,graphql,rabbitmq" alt="Backend skills" />
-
-<sub>Hono · tRPC · LoopBack · gRPC · WebSockets · Amazon SQS · REST APIs · Microservices · Event-Driven Architecture</sub>
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma" alt="Database skills" />
-
-<sub>Drizzle · Sequelize</sub>
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,js,tailwind,vite,html,css,sass,bootstrap" alt="Frontend skills" />
-
-<sub>React Native</sub>
-
-**Cloud & DevOps**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,vercel" alt="Cloud and DevOps skills" />
-
-<sub>Docker Compose · PM2 · CI/CD</sub>
-
-**Testing & Languages**
-
-<img src="https://skillicons.dev/icons?i=jest,py,php" alt="Testing and other languages" />
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,postgres,mysql,redis,rabbitmq,aws,docker,githubactions&perline=12" alt="Main tech stack" />
 
 </div>
 
----
+| Area | Tools |
+| :-- | :-- |
+| **Backend** | Node.js, NestJS, Express, Fastify, Hono, tRPC, GraphQL, gRPC, WebSockets |
+| **Frontend & Mobile** | React, Next.js, React Native, Redux, React Query, Tailwind CSS, Vite |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis, Prisma, Drizzle, Sequelize |
+| **Messaging** | RabbitMQ, Amazon SQS, event-driven architecture |
+| **Cloud & DevOps** | AWS (ECS, RDS, S3), DigitalOcean, Docker, Caddy, GitHub Actions, OpenTelemetry |
+| **AI** | MCP servers, LLM APIs, tool calling, structured output |
 
-## 💼 Experience
+## Experience
 
-| Role | Period | Highlights |
-| :-- | :-- | :-- |
-| **Fullstack Developer** · Fitlog | Nov 2024 – Present | Migrated legacy LoopBack services to **NestJS microservices** (RabbitMQ + gRPC), built SQS-based notification and queue-based statistics services, upgraded a large **React 16 → 18** app, integrated **Health Connect** into React Native |
-| **Fullstack Software Developer** · Appgain.io | Aug 2022 – Nov 2024 | Designed the **microservices** architecture of the Retail Gain invoice platform (Node.js + Python), built loyalty and engagement APIs, SDKs and a P2P video platform backend. **Top Performer award (x2)** |
+**Full Stack Developer · Fitlog** · Nov 2024 – present · remote
 
----
+- **Legacy to microservices:** moved features off a LoopBack 3 monolith onto NestJS services behind a BFF, over gRPC, TCP and RabbitMQ
+- **Chat rebuild:** moved chat out of the monolith into its own service. The old "last messages" query took **3–10 s**, discussion access had no authorization, and the client opened one socket per group
+- **Performance:** traced a check-in screen that took up to ~10 s to a query scanning **176,648 rows where it should read one**. Fixed the queries, cached token checks in the BFF, closed leaking sockets and set the same timeouts in all 11 services
+- **Infrastructure:** costed a move from AWS (**~$3,000/month**) to DigitalOcean with a projected saving of **~$1,600–1,900/month**, and built the Docker Compose + Caddy stack that runs dev and preprod with nightly backups to S3
+- **AI:** built MCP servers so AI agents can manage translations and the food system, and an AI worker that imports forms
+- **Product, web and mobile:** wearables sync (Health Connect + Apple Health), Stripe finance screens, before/after transformation exports with custom branding, an offline write queue, and the React 16 → 18 upgrade
+- About **4,500 commits across 24 repositories**
 
-## 🚀 Featured Projects
+**Full Stack Developer · Appgain.io** · Aug 2022 – Nov 2024
 
-### 🧾 Orino Apps — business management software
+- Designed the **microservices architecture** of the Retail Gain invoice platform (Node.js + Python)
+- Built loyalty and engagement APIs, client SDKs and the backend of a P2P video platform
+- **Top Performer award, twice**
 
-Retail and field-sales products built for [Orino Apps](https://www.orinoapps.com/), with a web admin dashboard for managing everything.
+## Products I built
 
-| Product | Description | Links |
-| :-- | :-- | :-- |
-| **Orino POS** | Point-of-sale system: billing, inventory, staff performance and real-time reports | [POS app](https://pos.orinoapps.com/) · [Admin dashboard](https://admin.orinoapps.com/login) · [Website](https://www.orinoapps.com/) |
-| **Orino Vansales** | Field sales and delivery management: plan and automate deliveries, take orders on the go, works offline and syncs with the warehouse | [Vansale app](https://vansale.orinoapps.com/login) · [Product page](https://www.orinoapps.com/vansales) |
+### 🎮 [Nile's End (آخر النيل)](https://nilesend.com)
 
-### 🔨 [Warshaty (ورشتي)](https://warshaty.net) — workshop management system
+<a href="https://play.google.com/store/apps/details?id=com.nilesend.app"><img src="assets/niles-end/how-long-can-you-last.jpg" alt="Nile's End: Egypt, 1985, three weeks after the bomb" width="100%" /></a>
 
-A management system for aluminum and UPVC workshops: calculates sizes and materials, prepares price quotes, and tracks the profit of every job. Arabic-first.
+An Egyptian offline survival game for Android, set in Egypt in 1985, three weeks after a nuclear war.
+Scavenge, craft and travel a real map of Egypt to find your family. **~1,600 daily players** on Google Play.
 
-### 🧪 Side projects
+- Built with **Godot**, in 5 languages (Arabic, Egyptian Arabic, Spanish, Portuguese, Turkish), with **1,600+ automated tests**
+- **Fastify + PostgreSQL** backend with an admin dashboard, player analytics, push campaigns, **over-the-air patches** and forced updates
+- Crash and ANR tracking with Sentry and Play Console, fixed release by release
 
-| Project | Description | Links |
-| :-- | :-- | :-- |
-| **Elegant Store** | Full stack e-commerce web application | [Live](https://elegant-store.vercel.app) · [Frontend](https://github.com/Mtanash/Elegant-store) · [API](https://github.com/Mtanash/Elegant-store-api) |
-| **LinkedIn Clone** | Social networking app with its own REST API | [Live](https://linkedin-clone-mtanash.vercel.app) · [Frontend](https://github.com/Mtanash/linkedin-clone) · [API](https://github.com/Mtanash/linkedin-clone-api) |
-| **Stock App** | Stock management website with a TypeScript API | [Live](https://stock-app-gold.vercel.app) · [Frontend](https://github.com/Mtanash/stock-app) · [API](https://github.com/Mtanash/stock-api) |
-| **Zombie Game** | Browser game built with JavaScript | [Play](https://zombie-game-nu.vercel.app) · [Code](https://github.com/Mtanash/zombie-game) |
+<p align="center">
+  <img src="assets/niles-end/search-every-house.jpg" alt="Search every house: 156 real towns" width="32%" />
+  <img src="assets/niles-end/fight-or-run.jpg" alt="Fight or run" width="32%" />
+  <img src="assets/niles-end/build-your-camp.jpg" alt="Build your camp" width="32%" />
+</p>
 
----
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-Nile's_End-05122A?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.nilesend.app)
+[![Website](https://img.shields.io/badge/Website-nilesend.com-05122A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nilesend.com)
 
-## 📊 GitHub Stats
+### 🧾 Orino POS & Vansales
 
-<div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Mtanash&show_icons=true&theme=dracula&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mtanash&layout=compact&langs_count=6&theme=dracula&hide_border=true" />
-</div>
+Business software for retail and field sales, built for [Orino Apps](https://www.orinoapps.com/).
 
----
+- **Orino POS**: billing, inventory, staff performance and real-time reports. [App](https://pos.orinoapps.com/) · [Website](https://www.orinoapps.com/)
+- **Orino Vansales**: field sales and deliveries that work offline and sync with the warehouse. [App](https://vansale.orinoapps.com/login) · [Product page](https://www.orinoapps.com/vansales)
+- One admin dashboard for both. [Dashboard](https://admin.orinoapps.com/login)
 
-## 📫 Let's connect
+### 🔨 [Warshaty (ورشتي)](https://warshaty.net)
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-tanash) · [Portfolio](https://mohamed-tanash.vercel.app/) · [GitHub](https://github.com/Mtanash)
+Management system for aluminum and UPVC workshops: calculates sizes and materials, prepares price quotes and tracks the profit of every job. Arabic first.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mtanash/mtanash/output/snake.svg" alt="Snake animation" />
-</div>
+## Open source
+
+- [**EGGamesDB**](https://github.com/Zeyad97/EGGamesDB), the open database of games made in Egypt ([eggamedb.com](https://www.eggamedb.com)): added Google Play and App Store listings for mobile games ([merged PR](https://github.com/Zeyad97/EGGamesDB/pull/10))
+
+## Let's talk
+
+Open to **full stack roles**, remote or with relocation.
+Email me at **[mohamedtanash104@gmail.com](mailto:mohamedtanash104@gmail.com)**, or find me on [LinkedIn](https://www.linkedin.com/in/mohamed-tanash).
